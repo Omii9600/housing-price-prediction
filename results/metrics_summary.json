@@ -1,0 +1,63 @@
+{
+  "ames_homes_after_cleaning": 2927,
+  "ames_test_homes": 586,
+  "final_model": "optimised blend (Ridge + Random Forest + Gradient Boosting, weights from out-of-fold NNLS)",
+  "blend_weights": {
+    "Ridge": 0.551,
+    "Random Forest": 0.0,
+    "Gradient Boosting": 0.449
+  },
+  "rmse": 18337,
+  "rmse_ci95": [
+    15391,
+    21178
+  ],
+  "mae": 11771,
+  "r2": 0.958,
+  "rmsle": 0.0926,
+  "mdape_pct": 4.93,
+  "within_10pct": 80.7,
+  "within_20pct": 96.1,
+  "interval90_coverage": 0.93,
+  "interval80_coverage": 0.845,
+  "interval90_halfwidth_pct": 16.1,
+  "time_split_rmsle": 0.1271,
+  "random_split_rmsle_ridge_gb_avg": 0.0927,
+  "model_test_rmse": {
+    "Ridge": 19879,
+    "Random Forest": 23646,
+    "Gradient Boosting": 18459,
+    "Simple average": 19398,
+    "Optimised blend": 18337,
+    "Stacking": 18187
+  },
+  "baseline_r2": {
+    "Ames/Ridge": 0.951,
+    "Ames/Random Forest": 0.933,
+    "Ames/Gradient Boosting": 0.948,
+    "Boston/Ridge": 0.742,
+    "Boston/Random Forest": 0.839,
+    "Boston/Gradient Boosting": 0.898,
+    "California/Ridge": 0.639,
+    "California/Random Forest": 0.77,
+    "California/Gradient Boosting": 0.746
+  },
+  "california": {
+    "Ridge | Random 5-fold CV": {
+      "rmse": 68064,
+      "r2": 0.652
+    },
+    "Ridge | Spatial block 5-fold CV": {
+      "rmse": 69517,
+      "r2": 0.637
+    },
+    "Hist Gradient Boosting | Random 5-fold CV": {
+      "rmse": 53437,
+      "r2": 0.786
+    },
+    "Hist Gradient Boosting | Spatial block 5-fold CV": {
+      "rmse": 65548,
+      "r2": 0.677
+    }
+  }
+}
