@@ -1,4 +1,4 @@
-# 🏠 House Price Prediction — a complete, honest ML case study
+# 🏠 House Price Prediction
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-pipelines-F7931E?logo=scikitlearn&logoColor=white)
